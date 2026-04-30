@@ -1,0 +1,2931 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bērziņš & Partneri – Zvērinātu advokātu birojs ar vairāk nekā 25 gadu pieredzi. Profesionāli juridiskie pakalpojumi uzņēmumiem un privātpersonām Rīgā.">
+    <title>Bērziņš & Partneri – Zvērinātu advokātu birojs</title>
+
+    <!-- Fonti -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+/* ===========================================================
+   BĒRZIŅŠ & PARTNERI – Stila lapa
+   =========================================================== */
+
+:root {
+    /* Krāsas – gaišais režīms */
+    --color-accent: #c9a96e;
+    --color-accent-dark: #a78b54;
+    --color-accent-light: #e0c891;
+    --color-text: #1a1f2e;
+    --color-text-soft: #4a5468;
+    --color-text-muted: #8892a6;
+    --color-bg: #ffffff;
+    --color-bg-alt: #f6f5f1;
+    --color-bg-card: #ffffff;
+    --color-border: #e8e6df;
+    --color-border-strong: #d4d1c7;
+    --color-shadow: rgba(26, 31, 46, 0.08);
+    --color-shadow-strong: rgba(26, 31, 46, 0.15);
+
+    /* Tipogrāfija */
+    --font-display: "Playfair Display", Georgia, serif;
+    --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Atstarpes */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2.5rem;
+    --space-xl: 4rem;
+    --space-2xl: 6rem;
+    --space-3xl: 9rem;
+
+    /* Konteiners */
+    --container-max: 1240px;
+    --container-padding: 1.5rem;
+
+    /* Pārejas */
+    --ease: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --transition: 0.4s var(--ease);
+
+    /* Robežas */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+
+    /* Header augstums */
+    --header-h: 80px;
+}
+
+/* Tumšais režīms */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-accent: #d4b87a;
+        --color-accent-dark: #b89860;
+        --color-accent-light: #e6d09a;
+        --color-text: #e8ecf3;
+        --color-text-soft: #b8c0d0;
+        --color-text-muted: #7a8499;
+        --color-bg: #0f172a;
+        --color-bg-alt: #1a2236;
+        --color-bg-card: #1a2236;
+        --color-border: #2a3349;
+        --color-border-strong: #3a4561;
+        --color-shadow: rgba(0, 0, 0, 0.3);
+        --color-shadow-strong: rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* ===========================================================
+   PAMATA STILI
+   =========================================================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: var(--header-h);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+/* Pielāgots kursors – paslēpj noklusējumu */
+@media (hover: hover) and (pointer: fine) {
+    body, a, button, input, textarea, select, label {
+        cursor: none;
+    }
+}
+
+img, svg {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    background: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Atlases krāsa */
+::selection {
+    background: var(--color-accent);
+    color: var(--color-bg);
+}
+
+/* ===========================================================
+   TIPOGRĀFIJA
+   =========================================================== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--color-text);
+}
+
+h1 em, h2 em, h3 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-accent);
+}
+
+p {
+    color: var(--color-text-soft);
+}
+
+.lead {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: var(--color-text-soft);
+}
+
+/* ===========================================================
+   KONTEINERS UN UTILĪTES
+   =========================================================== */
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+.section {
+    padding: var(--space-3xl) 0;
+    position: relative;
+}
+
+.section:nth-of-type(even) {
+    background: var(--color-bg-alt);
+}
+
+.section-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto var(--space-2xl);
+}
+
+.section-header .section-label {
+    display: inline-block;
+    margin-bottom: var(--space-md);
+}
+
+.section-label {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+}
+
+.section-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: var(--space-sm) 0;
+}
+
+.section-desc {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    margin-top: var(--space-md);
+    color: var(--color-text-soft);
+}
+
+/* Acu uzraksts (eyebrow) */
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: var(--space-md);
+}
+
+.eyebrow-line {
+    width: 32px;
+    height: 1px;
+    background: var(--color-accent);
+}
+
+/* ===========================================================
+   POGAS
+   =========================================================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.95rem 1.75rem;
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background: var(--color-text);
+    color: var(--color-bg);
+    border: 1px solid var(--color-text);
+}
+
+.btn-primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--color-accent);
+    transform: translateY(100%);
+    transition: transform 0.4s var(--ease-out);
+    z-index: 0;
+}
+
+.btn-primary:hover::before {
+    transform: translateY(0);
+}
+
+.btn-primary > * {
+    position: relative;
+    z-index: 1;
+}
+
+.btn-primary:hover {
+    border-color: var(--color-accent);
+    color: var(--color-bg);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px var(--color-shadow);
+}
+
+@media (prefers-color-scheme: dark) {
+    .btn-primary:hover {
+        color: var(--color-text);
+    }
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-border-strong);
+}
+
+.btn-ghost:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* ===========================================================
+   PIELĀGOTS PELES KURSORS
+   =========================================================== */
+.cursor-dot,
+.cursor-outline {
+    pointer-events: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    will-change: transform;
+}
+
+.cursor-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--color-accent);
+    transition: width 0.2s, height 0.2s, background 0.2s;
+}
+
+.cursor-outline {
+    width: 36px;
+    height: 36px;
+    border: 1.5px solid var(--color-accent);
+    transition: width 0.3s var(--ease-out), height 0.3s var(--ease-out),
+                border-color 0.3s, background 0.3s;
+}
+
+.cursor-outline.hover {
+    width: 64px;
+    height: 64px;
+    background: rgba(201, 169, 110, 0.1);
+    border-color: var(--color-accent);
+}
+
+.cursor-outline.click {
+    width: 24px;
+    height: 24px;
+}
+
+/* Mobilajās ierīcēs paslēpts */
+@media (hover: none), (pointer: coarse) {
+    .cursor-dot, .cursor-outline { display: none; }
+}
+
+/* ===========================================================
+   PROGRESA JOSLA
+   =========================================================== */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background: var(--color-accent);
+    z-index: 9998;
+    transition: width 0.1s linear;
+}
+
+/* ===========================================================
+   GALVENE / NAVIGĀCIJA
+   =========================================================== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-h);
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid transparent;
+    transition: all var(--transition);
+}
+
+@media (prefers-color-scheme: dark) {
+    .header {
+        background: rgba(15, 23, 42, 0.7);
+    }
+}
+
+.header.scrolled {
+    border-bottom-color: var(--color-border);
+    box-shadow: 0 4px 20px var(--color-shadow);
+}
+
+.nav {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--color-text);
+    color: var(--color-bg);
+    font-family: var(--font-display);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition);
+}
+
+.logo:hover .logo-mark {
+    background: var(--color-accent);
+}
+
+.logo-text em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-accent);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.nav-link {
+    position: relative;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text-soft);
+    padding: 0.5rem 0;
+    transition: color var(--transition);
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background: var(--color-accent);
+    transition: width 0.4s var(--ease-out);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-text);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-cta {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.875rem;
+}
+
+/* Mobilās izvēlnes poga */
+.nav-toggle {
+    display: none;
+    width: 40px;
+    height: 40px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 24px;
+    height: 1.5px;
+    background: var(--color-text);
+    transition: all 0.3s var(--ease);
+    transform-origin: center;
+}
+
+.nav-toggle.open span:nth-child(1) {
+    transform: translateY(6.5px) rotate(45deg);
+}
+
+.nav-toggle.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.open span:nth-child(3) {
+    transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* ===========================================================
+   HERO SEKCIJA
+   =========================================================== */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    padding: calc(var(--header-h) + var(--space-2xl)) 0 var(--space-2xl);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(var(--color-border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--color-border) 1px, transparent 1px);
+    background-size: 80px 80px;
+    opacity: 0.4;
+    mask-image: radial-gradient(ellipse at 70% 50%, black 0%, transparent 70%);
+    -webkit-mask-image: radial-gradient(ellipse at 70% 50%, black 0%, transparent 70%);
+}
+
+.hero-glow {
+    position: absolute;
+    top: 20%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(201, 169, 110, 0.18), transparent 60%);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+@media (prefers-color-scheme: dark) {
+    .hero-pattern { opacity: 0.2; }
+    .hero-glow {
+        background: radial-gradient(circle, rgba(212, 184, 122, 0.12), transparent 60%);
+    }
+}
+
+.hero-container {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-2xl);
+    align-items: center;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 6.5vw, 5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin-bottom: var(--space-md);
+    letter-spacing: -0.03em;
+}
+
+.hero-lead {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    max-width: 540px;
+    margin-bottom: var(--space-lg);
+    color: var(--color-text-soft);
+}
+
+.hero-actions {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-xl);
+}
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    position: relative;
+}
+
+.stat-num {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: var(--color-text);
+    line-height: 1;
+    display: inline-block;
+}
+
+.stat-suffix {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--color-accent);
+    margin-left: 2px;
+    vertical-align: top;
+}
+
+.stat-label {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-top: 0.4rem;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 50px;
+    background: var(--color-border-strong);
+}
+
+/* Hero vizuālā kartīte */
+.hero-visual {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 30px 60px var(--color-shadow), 0 8px 20px var(--color-shadow);
+    overflow: hidden;
+    transform: rotate(-1deg);
+    transition: transform 0.5s var(--ease-out);
+}
+
+.hero-card:hover {
+    transform: rotate(0) translateY(-6px);
+}
+
+.hero-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-bg-alt);
+}
+
+.hero-card-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color-border-strong);
+}
+
+.hero-card-title {
+    margin-left: auto;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.hero-card-body {
+    padding: 0.5rem 0;
+}
+
+.case-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    transition: background var(--transition);
+}
+
+.case-row:last-child {
+    border-bottom: none;
+}
+
+.case-row:hover {
+    background: var(--color-bg-alt);
+}
+
+.case-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.case-id {
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+
+.case-name {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.badge {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 100px;
+}
+
+.badge-success {
+    background: rgba(201, 169, 110, 0.15);
+    color: var(--color-accent-dark);
+}
+
+.badge-progress {
+    background: var(--color-bg-alt);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+}
+
+@media (prefers-color-scheme: dark) {
+    .badge-success {
+        background: rgba(212, 184, 122, 0.18);
+        color: var(--color-accent);
+    }
+}
+
+/* Medaļa */
+.hero-medal {
+    position: absolute;
+    bottom: -40px;
+    right: -40px;
+    width: 140px;
+    height: 140px;
+    z-index: 2;
+}
+
+.medal-ring {
+    width: 100%;
+    height: 100%;
+    background: var(--color-text);
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 12px 30px var(--color-shadow-strong);
+    animation: rotate 25s linear infinite;
+}
+
+.medal-text {
+    width: 100%;
+    height: 100%;
+    fill: var(--color-bg);
+    font-family: var(--font-body);
+    font-size: 7.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.medal-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--color-accent);
+    font-size: 1.75rem;
+    animation: rotate 25s linear infinite reverse;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Ritināšanas mājiens */
+.scroll-hint {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 26px;
+    height: 42px;
+    border: 1.5px solid var(--color-text-muted);
+    border-radius: 13px;
+    z-index: 3;
+}
+
+.scroll-hint span {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 3px;
+    height: 8px;
+    background: var(--color-accent);
+    border-radius: 2px;
+    animation: scrollHint 2s ease-in-out infinite;
+}
+
+@keyframes scrollHint {
+    0%, 100% { transform: translate(-50%, 0); opacity: 0; }
+    50% { transform: translate(-50%, 14px); opacity: 1; }
+}
+
+/* ===========================================================
+   PAR MUMS SEKCIJA
+   =========================================================== */
+.section-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--space-2xl);
+    align-items: start;
+}
+
+.section-intro {
+    position: sticky;
+    top: calc(var(--header-h) + var(--space-md));
+}
+
+.section-intro .section-title {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    margin-top: var(--space-md);
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+    margin-top: var(--space-md);
+}
+
+.value {
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
+}
+
+.value-icon {
+    width: 44px;
+    height: 44px;
+    color: var(--color-accent);
+    margin-bottom: var(--space-sm);
+}
+
+.value-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.value h3 {
+    font-size: 1.375rem;
+    margin-bottom: 0.5rem;
+}
+
+.value p {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+}
+
+/* ===========================================================
+   PAKALPOJUMI
+   =========================================================== */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--color-border);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.service-card {
+    position: relative;
+    padding: var(--space-lg);
+    background: var(--color-bg);
+    transition: all 0.4s var(--ease);
+    overflow: hidden;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--color-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.5s var(--ease-out);
+}
+
+.service-card:hover {
+    background: var(--color-bg-alt);
+}
+
+.service-card:hover::before {
+    transform: scaleX(1);
+}
+
+.service-num {
+    font-family: var(--font-display);
+    font-size: 0.875rem;
+    font-style: italic;
+    color: var(--color-accent);
+    letter-spacing: 0.1em;
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    color: var(--color-text);
+    margin: var(--space-md) 0 var(--space-md);
+    transition: color var(--transition), transform 0.5s var(--ease-out);
+}
+
+.service-card:hover .service-icon {
+    color: var(--color-accent);
+    transform: translateY(-4px);
+}
+
+.service-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.service-card p {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    flex: 1;
+    margin-bottom: var(--space-md);
+}
+
+.service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text);
+    align-self: flex-start;
+}
+
+.service-link svg {
+    transition: transform 0.3s var(--ease-out);
+}
+
+.service-link:hover {
+    color: var(--color-accent);
+}
+
+.service-link:hover svg {
+    transform: translateX(4px);
+}
+
+/* ===========================================================
+   PROCESS
+   =========================================================== */
+.process-timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 60px;
+}
+
+.process-line {
+    position: absolute;
+    left: 30px;
+    top: 12px;
+    bottom: 12px;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--color-border-strong) 10%, var(--color-border-strong) 90%, transparent);
+}
+
+.process-step {
+    position: relative;
+    padding: var(--space-md) 0 var(--space-lg) var(--space-lg);
+}
+
+.process-num {
+    position: absolute;
+    left: calc(-30px - var(--space-lg));
+    top: var(--space-md);
+    width: 60px;
+    height: 60px;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border-strong);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    transition: all var(--transition);
+    z-index: 1;
+}
+
+.process-step:hover .process-num {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-bg);
+    transform: scale(1.05);
+}
+
+.process-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.process-content p {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    max-width: 540px;
+}
+
+/* ===========================================================
+   KOMANDA
+   =========================================================== */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+}
+
+.team-card {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: all var(--transition);
+}
+
+.team-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px var(--color-shadow);
+}
+
+.team-photo {
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, var(--color-bg-alt), var(--color-border));
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.team-photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 30% 30%, rgba(201, 169, 110, 0.15), transparent 50%),
+        radial-gradient(circle at 70% 70%, rgba(26, 31, 46, 0.05), transparent 50%);
+}
+
+.team-initials {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 500;
+    color: var(--color-text);
+    opacity: 0.2;
+    letter-spacing: 0.05em;
+    transition: all 0.5s var(--ease-out);
+}
+
+.team-card:hover .team-initials {
+    color: var(--color-accent);
+    opacity: 0.6;
+    transform: scale(1.1);
+}
+
+.team-info {
+    padding: var(--space-lg);
+}
+
+.team-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.team-role {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    letter-spacing: 0.04em;
+    margin-bottom: var(--space-sm);
+}
+
+.team-info p {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    margin-bottom: var(--space-md);
+}
+
+.team-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.team-tags li {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.7rem;
+    background: var(--color-bg-alt);
+    color: var(--color-text-soft);
+    border-radius: 100px;
+    border: 1px solid var(--color-border);
+}
+
+/* ===========================================================
+   ATSAUKSMES
+   =========================================================== */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+    margin-bottom: var(--space-2xl);
+}
+
+.testimonial {
+    position: relative;
+    padding: var(--space-lg);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    transition: all var(--transition);
+}
+
+.testimonial:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px var(--color-shadow);
+}
+
+.testimonial-quote {
+    font-family: var(--font-display);
+    font-size: 5rem;
+    line-height: 0.6;
+    color: var(--color-accent);
+    font-style: italic;
+    height: 30px;
+}
+
+.testimonial blockquote p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    flex: 1;
+}
+
+.testimonial figcaption {
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
+}
+
+.testimonial figcaption strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-bottom: 0.2rem;
+}
+
+.testimonial figcaption span {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+}
+
+.awards {
+    text-align: center;
+    padding-top: var(--space-2xl);
+    border-top: 1px solid var(--color-border);
+}
+
+.awards-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-md);
+}
+
+.awards-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    color: var(--color-text-soft);
+    font-style: italic;
+}
+
+.awards-list span:nth-child(even) {
+    color: var(--color-accent);
+    font-style: normal;
+}
+
+/* ===========================================================
+   KONTAKTI
+   =========================================================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: var(--space-2xl);
+    align-items: start;
+}
+
+.contact-info .section-title {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    margin: var(--space-sm) 0 var(--space-md);
+}
+
+.contact-info .lead {
+    margin-bottom: var(--space-xl);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+    padding: var(--space-md) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.contact-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    color: var(--color-accent);
+}
+
+.contact-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 0.3rem;
+}
+
+.contact-item p {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+.contact-item a:hover {
+    color: var(--color-accent);
+}
+
+/* Forma */
+.contact-form {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    box-shadow: 0 30px 60px var(--color-shadow);
+}
+
+.form-header {
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.form-header h3 {
+    font-size: 1.75rem;
+    margin-bottom: 0.4rem;
+}
+
+.form-header p {
+    font-size: 0.9375rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+.form-field {
+    margin-bottom: var(--space-md);
+    position: relative;
+}
+
+.form-field label {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    color: var(--color-text);
+    background: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    transition: all var(--transition);
+}
+
+.form-field textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: var(--color-text-muted);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    background: var(--color-bg);
+    box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.15);
+}
+
+.form-field select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c9a96e' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+}
+
+.checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin: var(--space-md) 0;
+    font-size: 0.875rem;
+    color: var(--color-text-soft);
+    line-height: 1.5;
+}
+
+.checkbox input {
+    position: absolute;
+    opacity: 0;
+}
+
+.checkbox-mark {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    background: var(--color-bg-alt);
+    border: 1px solid var(--color-border-strong);
+    border-radius: 4px;
+    margin-top: 1px;
+    position: relative;
+    transition: all var(--transition);
+}
+
+.checkbox input:checked + .checkbox-mark {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.checkbox input:checked + .checkbox-mark::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 6px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.checkbox a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+.form-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    margin-top: var(--space-md);
+}
+
+.form-note svg {
+    color: var(--color-accent);
+}
+
+/* ===========================================================
+   KĀJENE
+   =========================================================== */
+.footer {
+    background: var(--color-text);
+    color: rgba(255, 255, 255, 0.7);
+    padding: var(--space-2xl) 0 var(--space-lg);
+    position: relative;
+}
+
+@media (prefers-color-scheme: dark) {
+    .footer {
+        background: #060c1a;
+        border-top: 1px solid var(--color-border);
+    }
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: var(--space-xl);
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand .logo {
+    color: white;
+    margin-bottom: var(--space-md);
+}
+
+.footer-brand .logo-mark {
+    background: var(--color-accent);
+    color: var(--color-text);
+}
+
+.footer-brand p {
+    font-size: 0.875rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.6);
+    max-width: 320px;
+}
+
+.footer-col h4 {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: var(--space-md);
+}
+
+.footer-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.footer-col a,
+.footer-col li {
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.7);
+    transition: color var(--transition);
+}
+
+.footer-col a:hover {
+    color: var(--color-accent);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-links {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+/* ===========================================================
+   ANIMĀCIJAS – atklāšanas efekts
+   =========================================================== */
+.reveal {
+    opacity: 0;
+    transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+    will-change: opacity, transform;
+}
+
+.reveal[data-reveal="up"] {
+    transform: translateY(40px);
+}
+
+.reveal[data-reveal="left"] {
+    transform: translateX(40px);
+}
+
+.reveal[data-reveal="right"] {
+    transform: translateX(-40px);
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* ===========================================================
+   RESPONSĪVĀ DIZAINS
+   =========================================================== */
+
+/* Planšete */
+@media (max-width: 1024px) {
+    :root {
+        --space-3xl: 6rem;
+        --space-2xl: 4rem;
+    }
+
+    .hero-container,
+    .section-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .section-intro {
+        position: static;
+    }
+
+    .services-grid,
+    .team-grid,
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-lg);
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-medal {
+        width: 110px;
+        height: 110px;
+        bottom: -30px;
+        right: -20px;
+    }
+}
+
+/* Mobilais telefons */
+@media (max-width: 768px) {
+    :root {
+        --container-padding: 1.25rem;
+        --space-3xl: 5rem;
+        --space-2xl: 3.5rem;
+    }
+
+    /* Mobilā navigācija */
+    .nav-menu {
+        position: fixed;
+        top: var(--header-h);
+        left: 0;
+        right: 0;
+        background: var(--color-bg);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: var(--space-lg) var(--container-padding);
+        border-bottom: 1px solid var(--color-border);
+        box-shadow: 0 20px 40px var(--color-shadow);
+        transform: translateY(-110%);
+        transition: transform 0.4s var(--ease-out);
+        max-height: calc(100vh - var(--header-h));
+        overflow-y: auto;
+    }
+
+    .nav-menu.open {
+        transform: translateY(0);
+    }
+
+    .nav-menu li {
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-menu li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-link {
+        display: block;
+        padding: var(--space-md) 0;
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    /* Hero pielāgojums */
+    .hero {
+        padding: calc(var(--header-h) + var(--space-xl)) 0 var(--space-xl);
+        min-height: auto;
+    }
+
+    .hero-stats {
+        gap: var(--space-sm);
+    }
+
+    .stat-divider {
+        display: none;
+    }
+
+    .stat {
+        flex: 1;
+        min-width: 80px;
+    }
+
+    .stat-num {
+        font-size: 2rem;
+    }
+
+    .hero-medal {
+        display: none;
+    }
+
+    .scroll-hint {
+        display: none;
+    }
+
+    /* Visi režģi vienā kolonnā */
+    .services-grid,
+    .team-grid,
+    .testimonials-grid,
+    .values {
+        grid-template-columns: 1fr;
+    }
+
+    /* Process */
+    .process-timeline {
+        padding-left: 50px;
+    }
+
+    .process-num {
+        left: -50px;
+        width: 50px;
+        height: 50px;
+        font-size: 0.875rem;
+    }
+
+    .process-line {
+        left: 25px;
+    }
+
+    /* Forma */
+    .contact-form {
+        padding: var(--space-lg);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Kājene */
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Hero kartīte */
+    .hero-card {
+        transform: rotate(0);
+        max-width: 100%;
+    }
+
+    .case-row {
+        padding: 0.85rem 1.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .section-title {
+        font-size: 1.875rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .stat-num {
+        font-size: 1.75rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+    <!-- Pielāgots peles kursors -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
+
+    <!-- Progresa josla -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navigācija -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Galvenā navigācija">
+            <a href="#sakums" class="logo" aria-label="Bērziņš & Partneri sākumlapa">
+                <span class="logo-mark">B&amp;P</span>
+                <span class="logo-text">Bērziņš <em>&amp;</em> Partneri</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#par-mums" class="nav-link">Par mums</a></li>
+                <li><a href="#pakalpojumi" class="nav-link">Pakalpojumi</a></li>
+                <li><a href="#komanda" class="nav-link">Komanda</a></li>
+                <li><a href="#atsauksmes" class="nav-link">Atsauksmes</a></li>
+                <li><a href="#kontakti" class="nav-link">Kontakti</a></li>
+            </ul>
+
+            <a href="#kontakti" class="btn btn-primary nav-cta">Pieteikt konsultāciju</a>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Atvērt izvēlni" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SEKCIJA -->
+        <section class="hero" id="sakums">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="hero-pattern"></div>
+                <div class="hero-glow"></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow reveal" data-reveal="up">
+                        <span class="eyebrow-line"></span>
+                        Zvērinātu advokātu birojs · Dibināts 1998
+                    </span>
+
+                    <h1 class="hero-title reveal" data-reveal="up" data-delay="100">
+                        Tiesiska <em>skaidrība</em><br>
+                        sarežģītā pasaulē.
+                    </h1>
+
+                    <p class="hero-lead reveal" data-reveal="up" data-delay="200">
+                        Vairāk nekā 25 gadu pieredze, pārstāvot uzņēmumus un privātpersonas
+                        komercdarbības, nekustamā īpašuma, darba un tiesvedības jautājumos.
+                        Mūsu klienti zina – mēs neapsolām vairāk, nekā varam izpildīt.
+                    </p>
+
+                    <div class="hero-actions reveal" data-reveal="up" data-delay="300">
+                        <a href="#kontakti" class="btn btn-primary">
+                            Bezmaksas konsultācija
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#pakalpojumi" class="btn btn-ghost">Mūsu pakalpojumi</a>
+                    </div>
+
+                    <div class="hero-stats reveal" data-reveal="up" data-delay="400">
+                        <div class="stat">
+                            <span class="stat-num" data-count="25">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Gadu pieredze</span>
+                        </div>
+                        <div class="stat-divider" aria-hidden="true"></div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="1200">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Atrisinātas lietas</span>
+                        </div>
+                        <div class="stat-divider" aria-hidden="true"></div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="98">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Klientu apmierinātība</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal" data-reveal="left" data-delay="500" aria-hidden="true">
+                    <div class="hero-card">
+                        <div class="hero-card-header">
+                            <span class="hero-card-dot"></span>
+                            <span class="hero-card-dot"></span>
+                            <span class="hero-card-dot"></span>
+                            <span class="hero-card-title">Lietas statuss</span>
+                        </div>
+                        <div class="hero-card-body">
+                            <div class="case-row">
+                                <div class="case-info">
+                                    <span class="case-id">№ 2026/04‑127</span>
+                                    <span class="case-name">Komercstrīds · SIA Apgāds</span>
+                                </div>
+                                <span class="badge badge-success">Atrisināts</span>
+                            </div>
+                            <div class="case-row">
+                                <div class="case-info">
+                                    <span class="case-id">№ 2026/03‑094</span>
+                                    <span class="case-name">Nekustamais īpašums</span>
+                                </div>
+                                <span class="badge badge-progress">Procesā</span>
+                            </div>
+                            <div class="case-row">
+                                <div class="case-info">
+                                    <span class="case-id">№ 2026/03‑081</span>
+                                    <span class="case-name">Darba tiesības</span>
+                                </div>
+                                <span class="badge badge-success">Atrisināts</span>
+                            </div>
+                            <div class="case-row">
+                                <div class="case-info">
+                                    <span class="case-id">№ 2026/02‑063</span>
+                                    <span class="case-name">Mantojuma lieta</span>
+                                </div>
+                                <span class="badge badge-progress">Procesā</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-medal">
+                        <div class="medal-ring">
+                            <svg viewBox="0 0 100 100" class="medal-text">
+                                <defs>
+                                    <path id="circlePath" d="M 50, 50 m -38, 0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"/>
+                                </defs>
+                                <text>
+                                    <textPath href="#circlePath">CHAMBERS EUROPE · BAND 1 · LATVIA · 2024 · </textPath>
+                                </text>
+                            </svg>
+                            <span class="medal-center">★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#par-mums" class="scroll-hint" aria-label="Ritināt uz leju">
+                <span></span>
+            </a>
+        </section>
+
+        <!-- PAR MUMS SEKCIJA -->
+        <section class="section about" id="par-mums">
+            <div class="container">
+                <div class="section-grid">
+                    <div class="section-intro reveal" data-reveal="right">
+                        <span class="section-label">01 — Par mums</span>
+                        <h2 class="section-title">
+                            Pieredze, kas <em>runā</em> caur rezultātiem.
+                        </h2>
+                    </div>
+
+                    <div class="about-content">
+                        <p class="lead reveal" data-reveal="up" data-delay="100">
+                            Bērziņš &amp; Partneri ir viens no pieredzējušākajiem zvērinātu advokātu
+                            birojiem Latvijā. Kopš 1998. gada esam pārstāvējuši klientu intereses
+                            visos Latvijas tiesu līmeņos, kā arī starptautiskās šķīrējtiesās.
+                        </p>
+
+                        <div class="values">
+                            <div class="value reveal" data-reveal="up" data-delay="150">
+                                <div class="value-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M12 2L4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4z"/>
+                                    </svg>
+                                </div>
+                                <h3>Konfidencialitāte</h3>
+                                <p>Klienta uzticība ir mūsu profesionālā darba pamats. Katra detaļa paliek mūsu telpās.</p>
+                            </div>
+
+                            <div class="value reveal" data-reveal="up" data-delay="250">
+                                <div class="value-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                                    </svg>
+                                </div>
+                                <h3>Skaidrība</h3>
+                                <p>Sarežģītus juridiskus jautājumus skaidrojam vienkāršā, saprotamā valodā – bez liekas birokrātijas.</p>
+                            </div>
+
+                            <div class="value reveal" data-reveal="up" data-delay="350">
+                                <div class="value-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/>
+                                    </svg>
+                                </div>
+                                <h3>Atbildība</h3>
+                                <p>Mēs apsolām tikai to, ko spējam izpildīt. Un izpildām vairāk, nekā apsolām.</p>
+                            </div>
+
+                            <div class="value reveal" data-reveal="up" data-delay="450">
+                                <div class="value-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
+                                    </svg>
+                                </div>
+                                <h3>Tradīcija</h3>
+                                <p>Trīs paaudzes juristu, vienots standarts. Mūsu pamatvērtības nemainās ar laikmetu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAKALPOJUMI -->
+        <section class="section services" id="pakalpojumi">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label reveal" data-reveal="up">02 — Pakalpojumi</span>
+                    <h2 class="section-title reveal" data-reveal="up" data-delay="100">
+                        Tiesību nozares, kurās<br>esam <em>nepārspēti</em>.
+                    </h2>
+                    <p class="section-desc reveal" data-reveal="up" data-delay="200">
+                        Sešas specializācijas jomas. Vienota kvalitāte. Individuāla pieeja katrai lietai.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal" data-reveal="up" data-delay="100">
+                        <span class="service-num">01</span>
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/>
+                            </svg>
+                        </div>
+                        <h3>Komerctiesības</h3>
+                        <p>Uzņēmumu dibināšana, reorganizācija, akcionāru strīdi, M&amp;A darījumi un korporatīvā pārvaldība.</p>
+                        <a href="#kontakti" class="service-link">Uzzināt vairāk
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal" data-reveal="up" data-delay="200">
+                        <span class="service-num">02</span>
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/>
+                            </svg>
+                        </div>
+                        <h3>Nekustamais īpašums</h3>
+                        <p>Pirkuma līgumi, nomas attiecības, būvniecības strīdi un nekustamā īpašuma reģistrācijas jautājumi.</p>
+                        <a href="#kontakti" class="service-link">Uzzināt vairāk
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal" data-reveal="up" data-delay="300">
+                        <span class="service-num">03</span>
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/>
+                            </svg>
+                        </div>
+                        <h3>Darba tiesības</h3>
+                        <p>Darba līgumi, darba strīdi, atlaišanas procedūras, kolektīvie strīdi un darbaspēka jautājumi.</p>
+                        <a href="#kontakti" class="service-link">Uzzināt vairāk
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal" data-reveal="up" data-delay="100">
+                        <span class="service-num">04</span>
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+                            </svg>
+                        </div>
+                        <h3>Tiesvedība</h3>
+                        <p>Pārstāvība visu instanču tiesās, strīdu izšķiršana šķīrējtiesā un mediācijas procesos.</p>
+                        <a href="#kontakti" class="service-link">Uzzināt vairāk
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal" data-reveal="up" data-delay="200">
+                        <span class="service-num">05</span>
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>Mantojuma tiesības</h3>
+                        <p>Testamentu sagatavošana, mantojuma sadale, mantojuma līgumi un strīdi starp mantiniekiem.</p>
+                        <a href="#kontakti" class="service-link">Uzzināt vairāk
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal" data-reveal="up" data-delay="300">
+                        <span class="service-num">06</span>
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/>
+                            </svg>
+                        </div>
+                        <h3>Intelektuālais īpašums</h3>
+                        <p>Preču zīmju reģistrācija, autortiesības, licences līgumi un IT/digitālo tiesību jautājumi.</p>
+                        <a href="#kontakti" class="service-link">Uzzināt vairāk
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="section process">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label reveal" data-reveal="up">03 — Process</span>
+                    <h2 class="section-title reveal" data-reveal="up" data-delay="100">
+                        No <em>pirmā kontakta</em><br>līdz risinājumam.
+                    </h2>
+                </div>
+
+                <div class="process-timeline">
+                    <div class="process-line" aria-hidden="true"></div>
+
+                    <div class="process-step reveal" data-reveal="right" data-delay="100">
+                        <span class="process-num">01</span>
+                        <div class="process-content">
+                            <h3>Sākotnējā konsultācija</h3>
+                            <p>30 minūšu bezmaksas saruna, kuras laikā izprotam jūsu situāciju un novērtējam lietas perspektīvas. Bez saistībām.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal" data-reveal="left" data-delay="200">
+                        <span class="process-num">02</span>
+                        <div class="process-content">
+                            <h3>Stratēģijas izstrāde</h3>
+                            <p>Detalizēta lietas analīze, dokumentu pārskate un personalizētas rīcības stratēģijas izstrāde ar caurskatāmiem termiņiem.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal" data-reveal="right" data-delay="300">
+                        <span class="process-num">03</span>
+                        <div class="process-content">
+                            <h3>Aktīva pārstāvība</h3>
+                            <p>Profesionāla jūsu interešu aizstāvība sarunās, dokumentu sagatavošanā, tiesās vai šķīrējtiesā – jebkurā instancē.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal" data-reveal="left" data-delay="400">
+                        <span class="process-num">04</span>
+                        <div class="process-content">
+                            <h3>Risinājums un pārraudzība</h3>
+                            <p>Lietas noslēgšana ar dokumentētu rezultātu un pēcpārbaude, lai pārliecinātos, ka risinājums tiek pareizi īstenots.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KOMANDA -->
+        <section class="section team" id="komanda">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label reveal" data-reveal="up">04 — Komanda</span>
+                    <h2 class="section-title reveal" data-reveal="up" data-delay="100">
+                        Juristi, kuriem<br><em>uzticas</em> uzņēmumi.
+                    </h2>
+                    <p class="section-desc reveal" data-reveal="up" data-delay="200">
+                        Mūsu komandas pamats ir cilvēki – pieredzējuši, smalkjūtīgi un nelokāmi savās pārliecībās.
+                    </p>
+                </div>
+
+                <div class="team-grid">
+                    <article class="team-card reveal" data-reveal="up" data-delay="100">
+                        <div class="team-photo" aria-hidden="true">
+                            <span class="team-initials">JB</span>
+                        </div>
+                        <div class="team-info">
+                            <h3>Juris Bērziņš</h3>
+                            <span class="team-role">Vadošais partneris · Zvērināts advokāts</span>
+                            <p>27 gadu pieredze komerctiesībās un tiesvedībā. LU Juridiskās fakultātes absolvents (LL.M.). Specializācija – sarežģīti komercstrīdi un M&amp;A darījumi.</p>
+                            <ul class="team-tags">
+                                <li>Komerctiesības</li>
+                                <li>M&amp;A</li>
+                                <li>Tiesvedība</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="team-card reveal" data-reveal="up" data-delay="200">
+                        <div class="team-photo" aria-hidden="true">
+                            <span class="team-initials">AK</span>
+                        </div>
+                        <div class="team-info">
+                            <h3>Anna Krūmiņa</h3>
+                            <span class="team-role">Partnere · Zvērināta advokāte</span>
+                            <p>18 gadu pieredze nekustamā īpašuma un būvniecības tiesību jomā. Sertificēta mediatore, kas palīdzējusi atrisināt vairāk nekā 200 sarežģītu strīdu.</p>
+                            <ul class="team-tags">
+                                <li>Nekustamais īpašums</li>
+                                <li>Būvniecība</li>
+                                <li>Mediācija</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="team-card reveal" data-reveal="up" data-delay="300">
+                        <div class="team-photo" aria-hidden="true">
+                            <span class="team-initials">MO</span>
+                        </div>
+                        <div class="team-info">
+                            <h3>Mārtiņš Ozols</h3>
+                            <span class="team-role">Vecākais jurists</span>
+                            <p>12 gadu pieredze darba tiesībās un intelektuālā īpašuma jomā. Patentu pilnvarotais ar specializāciju IT uzņēmumu juridiskajā konsultēšanā.</p>
+                            <ul class="team-tags">
+                                <li>Darba tiesības</li>
+                                <li>IT/IP</li>
+                                <li>Datu aizsardzība</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATSAUKSMES -->
+        <section class="section testimonials" id="atsauksmes">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label reveal" data-reveal="up">05 — Atsauksmes</span>
+                    <h2 class="section-title reveal" data-reveal="up" data-delay="100">
+                        Mūsu klientu<br><em>vārdi</em>, ne mūsējie.
+                    </h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <figure class="testimonial reveal" data-reveal="up" data-delay="100">
+                        <div class="testimonial-quote" aria-hidden="true">"</div>
+                        <blockquote>
+                            <p>Bērziņš &amp; Partneri palīdzēja mums atrisināt sarežģītu komercstrīdu, kas ilga gandrīz divus gadus. Viņu profesionalitāte un stratēģiskā domāšana ietaupīja mūsu uzņēmumam ievērojamus līdzekļus.</p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>Edgars Liepiņš</strong>
+                            <span>Valdes priekšsēdētājs, SIA Nordic Trade</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial reveal" data-reveal="up" data-delay="200">
+                        <div class="testimonial-quote" aria-hidden="true">"</div>
+                        <blockquote>
+                            <p>Reti sastopams birojs, kur juridisku jautājumu izklāsta tik skaidri, ka pat man, kas nav jurists, viss kļūst saprotams. Anna patiesi rūpējas par klienta interesēm.</p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>Lauma Vītoliņa</strong>
+                            <span>Privātklients · Mantojuma lieta</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial reveal" data-reveal="up" data-delay="300">
+                        <div class="testimonial-quote" aria-hidden="true">"</div>
+                        <blockquote>
+                            <p>Strādājam kopā jau septīto gadu. Mūsu uzņēmuma juridiskais atbalsts ir Mārtiņa rokās, un mēs vienmēr esam mierīgi – problēmas tiek atrisinātas, pirms tās kļūst par krīzēm.</p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>Kristaps Zariņš</strong>
+                            <span>Dibinātājs, TechBaltic</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="awards reveal" data-reveal="up">
+                    <span class="awards-label">Atzinības un sertifikāti</span>
+                    <div class="awards-list">
+                        <span>Chambers Europe — Band 1</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Legal 500 — Tier 1</span>
+                        <span aria-hidden="true">·</span>
+                        <span>IFLR1000 — Recommended</span>
+                        <span aria-hidden="true">·</span>
+                        <span>WTR 1000</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAKTI -->
+        <section class="section contact" id="kontakti">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-label reveal" data-reveal="right">06 — Kontakti</span>
+                        <h2 class="section-title reveal" data-reveal="right" data-delay="100">
+                            Pirmā saruna<br>ir <em>bez maksas</em>.
+                        </h2>
+                        <p class="lead reveal" data-reveal="right" data-delay="200">
+                            Aizpildiet pieteikumu, un mēs ar jums sazināsimies vienas darba dienas laikā.
+                            Visa sniegtā informācija ir konfidenciāla.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item reveal" data-reveal="right" data-delay="300">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="contact-label">Birojs</span>
+                                    <p>Brīvības iela 152, Rīga, LV‑1012</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item reveal" data-reveal="right" data-delay="400">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="contact-label">Tālrunis</span>
+                                    <p><a href="tel:+37167123456">+371 67 123 456</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item reveal" data-reveal="right" data-delay="500">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="contact-label">E‑pasts</span>
+                                    <p><a href="mailto:info@berzins-partneri.lv">info@berzins-partneri.lv</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item reveal" data-reveal="right" data-delay="600">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="contact-label">Darba laiks</span>
+                                    <p>P.–Pk. 9:00–18:00<br>Citos laikos pēc vienošanās</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal" data-reveal="left" data-delay="200" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                        <!-- Web3Forms konfigurācija -->
+                        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                        <input type="hidden" name="subject" value="Jauns pieteikums no Bērziņš & Partneri mājaslapas">
+                        <input type="hidden" name="from_name" value="Bērziņš & Partneri – Mājaslapa">
+                        <!-- Honeypot pretspams -->
+                        <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+
+                        <div class="form-header">
+                            <h3>Pieteikt konsultāciju</h3>
+                            <p>Aizpildiet formu un saņemiet atbildi 24 stundu laikā.</p>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="name">Vārds, uzvārds</label>
+                                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Jūsu vārds">
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Tālrunis</label>
+                                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+371 ...">
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">E‑pasta adrese</label>
+                            <input type="email" id="email" name="email" required autocomplete="email" placeholder="jusu@epasts.lv">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="topic">Jautājuma joma</label>
+                            <select id="topic" name="topic" required>
+                                <option value="">Izvēlieties...</option>
+                                <option>Komerctiesības</option>
+                                <option>Nekustamais īpašums</option>
+                                <option>Darba tiesības</option>
+                                <option>Tiesvedība</option>
+                                <option>Mantojuma tiesības</option>
+                                <option>Intelektuālais īpašums</option>
+                                <option>Cits jautājums</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message">Īss situācijas apraksts</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Pastāstiet par savu situāciju..."></textarea>
+                        </div>
+
+                        <label class="checkbox">
+                            <input type="checkbox" required>
+                            <span class="checkbox-mark" aria-hidden="true"></span>
+                            <span>Piekrītu personas datu apstrādei saskaņā ar <a href="#" tabindex="0">privātuma politiku</a>.</span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Nosūtīt pieteikumu
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+
+                        <p class="form-note">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                            Visa informācija ir aizsargāta ar advokāta noslēpumu.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- KĀJENE -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#sakums" class="logo">
+                        <span class="logo-mark">B&amp;P</span>
+                        <span class="logo-text">Bērziņš <em>&amp;</em> Partneri</span>
+                    </a>
+                    <p>Zvērinātu advokātu birojs. Reģ. Nr. 40003456789. Latvijas Zvērinātu advokātu padomes biedrs kopš 1998. gada.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Pakalpojumi</h4>
+                    <ul>
+                        <li><a href="#pakalpojumi">Komerctiesības</a></li>
+                        <li><a href="#pakalpojumi">Nekustamais īpašums</a></li>
+                        <li><a href="#pakalpojumi">Darba tiesības</a></li>
+                        <li><a href="#pakalpojumi">Tiesvedība</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Birojs</h4>
+                    <ul>
+                        <li><a href="#par-mums">Par mums</a></li>
+                        <li><a href="#komanda">Komanda</a></li>
+                        <li><a href="#atsauksmes">Atsauksmes</a></li>
+                        <li><a href="#kontakti">Kontakti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sazinies</h4>
+                    <ul>
+                        <li>Brīvības iela 152, Rīga</li>
+                        <li><a href="tel:+37167123456">+371 67 123 456</a></li>
+                        <li><a href="mailto:info@berzins-partneri.lv">info@berzins-partneri.lv</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Bērziņš &amp; Partneri. Visas tiesības aizsargātas.</p>
+                <div class="footer-links">
+                    <a href="#">Privātuma politika</a>
+                    <a href="#">Lietošanas noteikumi</a>
+                    <a href="#">Sīkdatnes</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+/* ===========================================================
+   BĒRZIŅŠ & PARTNERI – JavaScript funkcionalitāte
+   =========================================================== */
+
+(() => {
+    'use strict';
+
+    // Pārbauda, vai ir pieejama hover ierīce (ne touch)
+    const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ============================================================
+       1. PIELĀGOTS PELES KURSORS
+       ============================================================ */
+    const initCustomCursor = () => {
+        if (!isDesktop) return;
+
+        const dot = document.querySelector('.cursor-dot');
+        const outline = document.querySelector('.cursor-outline');
+        if (!dot || !outline) return;
+
+        let mouseX = 0, mouseY = 0;
+        let outlineX = 0, outlineY = 0;
+
+        // Sekot peles kustībai
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            // Punktiņš seko tieši
+            dot.style.transform = `translate(${mouseX}px, ${mouseY}px) translate(-50%, -50%)`;
+        });
+
+        // Vienmērīga apļa sekošana
+        const animateOutline = () => {
+            // Easing efekts – aplis seko ar nedaudz aizkavi
+            outlineX += (mouseX - outlineX) * 0.18;
+            outlineY += (mouseY - outlineY) * 0.18;
+            outline.style.transform = `translate(${outlineX}px, ${outlineY}px) translate(-50%, -50%)`;
+            requestAnimationFrame(animateOutline);
+        };
+        animateOutline();
+
+        // Paplašināšana virs noklikšķināmiem elementiem
+        const interactiveSelectors = 'a, button, input, textarea, select, label, [data-cursor="hover"], .service-card, .team-card, .testimonial';
+        document.querySelectorAll(interactiveSelectors).forEach(el => {
+            el.addEventListener('mouseenter', () => outline.classList.add('hover'));
+            el.addEventListener('mouseleave', () => outline.classList.remove('hover'));
+        });
+
+        // Klikšķa efekts
+        document.addEventListener('mousedown', () => outline.classList.add('click'));
+        document.addEventListener('mouseup', () => outline.classList.remove('click'));
+
+        // Paslēpt kursoru, kad pele atstāj logu
+        document.addEventListener('mouseleave', () => {
+            dot.style.opacity = '0';
+            outline.style.opacity = '0';
+        });
+        document.addEventListener('mouseenter', () => {
+            dot.style.opacity = '1';
+            outline.style.opacity = '1';
+        });
+    };
+
+    /* ============================================================
+       2. RITINĀŠANAS PROGRESA JOSLA UN HEADER STILS
+       ============================================================ */
+    const initScrollEffects = () => {
+        const progress = document.querySelector('.scroll-progress');
+        const header = document.querySelector('.header');
+
+        const updateScroll = () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / scrollHeight) * 100;
+
+            if (progress) progress.style.width = `${scrollPercent}%`;
+
+            if (header) {
+                if (scrollTop > 30) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            }
+        };
+
+        // Optimizēta ar requestAnimationFrame
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    updateScroll();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+
+        updateScroll();
+    };
+
+    /* ============================================================
+       3. INTERSECTION OBSERVER – ELEMENTU ATKLĀŠANAS ANIMĀCIJAS
+       ============================================================ */
+    const initRevealAnimations = () => {
+        const reveals = document.querySelectorAll('.reveal');
+        if (!reveals.length) return;
+
+        // Ja lietotājs ir atspējojis animācijas, parādām uzreiz
+        if (prefersReducedMotion) {
+            reveals.forEach(el => el.classList.add('visible'));
+            return;
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const delay = parseInt(entry.target.dataset.delay) || 0;
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, delay);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: '0px 0px -60px 0px'
+        });
+
+        reveals.forEach(el => observer.observe(el));
+    };
+
+    /* ============================================================
+       4. SKAITĻU SKAITĪTĀJS HERO STATISTIKAI
+       ============================================================ */
+    const initCounters = () => {
+        const counters = document.querySelectorAll('[data-count]');
+        if (!counters.length) return;
+
+        const animateCounter = (el) => {
+            const target = parseInt(el.dataset.count);
+            const duration = 2000;
+            const startTime = performance.now();
+
+            const tick = (now) => {
+                const elapsed = now - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                // Easing – ease-out cubic
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const current = Math.floor(eased * target);
+                el.textContent = current.toLocaleString('lv-LV');
+
+                if (progress < 1) {
+                    requestAnimationFrame(tick);
+                } else {
+                    el.textContent = target.toLocaleString('lv-LV');
+                }
+            };
+
+            requestAnimationFrame(tick);
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(c => observer.observe(c));
+    };
+
+    /* ============================================================
+       5. MOBILĀ NAVIGĀCIJA
+       ============================================================ */
+    const initMobileNav = () => {
+        const toggle = document.getElementById('nav-toggle');
+        const menu = document.getElementById('nav-menu');
+        if (!toggle || !menu) return;
+
+        const closeMenu = () => {
+            toggle.classList.remove('open');
+            menu.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Atvērt izvēlni');
+            document.body.style.overflow = '';
+        };
+
+        const openMenu = () => {
+            toggle.classList.add('open');
+            menu.classList.add('open');
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.setAttribute('aria-label', 'Aizvērt izvēlni');
+            document.body.style.overflow = 'hidden';
+        };
+
+        toggle.addEventListener('click', () => {
+            if (menu.classList.contains('open')) {
+                closeMenu();
+            } else {
+                openMenu();
+            }
+        });
+
+        // Aizvērt, klikšķinot uz saites
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Aizvērt, ja maina uz desktop izmēru
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768 && menu.classList.contains('open')) {
+                closeMenu();
+            }
+        });
+
+        // Aizvērt ar Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && menu.classList.contains('open')) {
+                closeMenu();
+            }
+        });
+    };
+
+    /* ============================================================
+       6. AKTĪVĀS NAVIGĀCIJAS IZCELŠANA (Scrollspy)
+       ============================================================ */
+    const initScrollSpy = () => {
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        if (!sections.length) return;
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                    });
+                }
+            });
+        }, {
+            rootMargin: '-40% 0px -55% 0px',
+            threshold: 0
+        });
+
+        sections.forEach(section => observer.observe(section));
+    };
+
+    /* ============================================================
+       7. FORMAS APSTRĀDE – Web3Forms integrācija
+       ============================================================ */
+    const initContactForm = () => {
+        const form = document.querySelector('.contact-form');
+        if (!form) return;
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Pārbauda obligātos laukus
+            const requiredFields = form.querySelectorAll('[required]');
+            let isValid = true;
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim() || (field.type === 'checkbox' && !field.checked)) {
+                    isValid = false;
+                    field.style.borderColor = '#d4505a';
+                    setTimeout(() => {
+                        field.style.borderColor = '';
+                    }, 3000);
+                }
+            });
+
+            if (!isValid) {
+                showNotification('Lūdzu, aizpildiet visus obligātos laukus.', 'error');
+                return;
+            }
+
+            // Pārbauda, vai access_key ir konfigurēts
+            const accessKey = form.querySelector('input[name="access_key"]')?.value;
+            if (!accessKey || accessKey === 'YOUR_ACCESS_KEY_HERE') {
+                showNotification('Forma nav konfigurēta. Lūdzu, sazinieties ar mums tieši pa tālruni vai e-pastu.', 'error');
+                console.warn('Web3Forms access_key nav iestatīts. Iegūstiet to no https://web3forms.com');
+                return;
+            }
+
+            // Reāla nosūtīšana uz Web3Forms
+            const button = form.querySelector('button[type="submit"]');
+            const originalContent = button.innerHTML;
+            button.innerHTML = 'Nosūta...';
+            button.disabled = true;
+
+            try {
+                const formData = new FormData(form);
+                const payload = Object.fromEntries(formData);
+
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    showNotification('Paldies! Jūsu pieteikums ir saņemts. Sazināsimies 24 stundu laikā.', 'success');
+                    form.reset();
+                } else {
+                    console.error('Web3Forms kļūda:', result);
+                    showNotification('Diemžēl radās kļūda. Lūdzu, mēģiniet vēlāk vai zvaniet mums tieši.', 'error');
+                }
+            } catch (err) {
+                console.error('Tīkla kļūda:', err);
+                showNotification('Nevarējām nosūtīt pieteikumu. Pārbaudiet interneta savienojumu.', 'error');
+            } finally {
+                button.innerHTML = originalContent;
+                button.disabled = false;
+            }
+        });
+    };
+
+    /* ============================================================
+       8. PAZIŅOJUMU SISTĒMA
+       ============================================================ */
+    const showNotification = (message, type = 'success') => {
+        // Noņem iepriekšējos paziņojumus
+        document.querySelectorAll('.notification').forEach(n => n.remove());
+
+        const notification = document.createElement('div');
+        notification.className = `notification notification-${type}`;
+        notification.textContent = message;
+        notification.style.cssText = `
+            position: fixed;
+            top: 100px;
+            right: 24px;
+            max-width: 380px;
+            padding: 16px 20px;
+            background: ${type === 'success' ? '#1a1f2e' : '#d4505a'};
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            border-radius: 8px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            border-left: 3px solid #c9a96e;
+            z-index: 10000;
+            transform: translateX(120%);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        `;
+
+        document.body.appendChild(notification);
+
+        // Animēta parādīšanās
+        requestAnimationFrame(() => {
+            notification.style.transform = 'translateX(0)';
+        });
+
+        // Automātiska aizvēršana
+        setTimeout(() => {
+            notification.style.transform = 'translateX(120%)';
+            setTimeout(() => notification.remove(), 400);
+        }, 4500);
+    };
+
+    /* ============================================================
+       9. ENKURA SAITE – PAPILDU UZLABOJUMI
+       ============================================================ */
+    const initSmoothAnchors = () => {
+        // CSS jau apstrādā smooth scrolling, bet pievienojam offset header dēļ
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const href = link.getAttribute('href');
+                if (href === '#' || href === '') return;
+
+                const target = document.querySelector(href);
+                if (!target) return;
+
+                e.preventDefault();
+                const headerHeight = document.querySelector('.header')?.offsetHeight || 80;
+                const targetPos = target.getBoundingClientRect().top + window.pageYOffset - headerHeight + 1;
+
+                window.scrollTo({
+                    top: targetPos,
+                    behavior: prefersReducedMotion ? 'auto' : 'smooth'
+                });
+            });
+        });
+    };
+
+    /* ============================================================
+       10. PARALAKSE EFEKTS HERO FONA ELEMENTIEM
+       ============================================================ */
+    const initParallax = () => {
+        if (prefersReducedMotion) return;
+
+        const glow = document.querySelector('.hero-glow');
+        const pattern = document.querySelector('.hero-pattern');
+        if (!glow && !pattern) return;
+
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    const scrollY = window.pageYOffset;
+                    if (scrollY < window.innerHeight) {
+                        if (glow) glow.style.transform = `translateY(${scrollY * 0.3}px)`;
+                        if (pattern) pattern.style.transform = `translateY(${scrollY * 0.15}px)`;
+                    }
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+    };
+
+    /* ============================================================
+       INICIALIZĀCIJA
+       ============================================================ */
+    const init = () => {
+        initCustomCursor();
+        initScrollEffects();
+        initRevealAnimations();
+        initCounters();
+        initMobileNav();
+        initScrollSpy();
+        initContactForm();
+        initSmoothAnchors();
+        initParallax();
+    };
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();
+
+</script>
+</body>
+</html>
